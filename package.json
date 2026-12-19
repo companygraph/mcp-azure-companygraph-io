@@ -17,8 +17,8 @@
     "@companygraph/mcp-server": "0.81.0"
   },
   "devDependencies": {
-    "@modelcontextprotocol/client": "^2.5.0",
+    "@modelcontextprotocol/client": "^2.6.0",
     "@robertblust/design": "github:robertblust/design#v0.168.0",
-    "playwright": "^1.66.0"
+    "playwright": "^1.66.1"
   }
 }
